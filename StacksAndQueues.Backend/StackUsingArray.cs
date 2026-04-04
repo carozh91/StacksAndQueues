@@ -1,6 +1,6 @@
 ﻿namespace StacksAndQueues.Backend;
 
-public class StackUsingArray<T>
+public class StackUsingArray<T> : IStack<T>
 
 {
     private T[] _stack;
@@ -14,7 +14,7 @@ public class StackUsingArray<T>
 
     public void Push(T item)
     {
-        if (_top == _stack.Length - 1) 
+        if (_top == _stack.Length - 1)
         {
             throw new InvalidOperationException("Stack is full.");
         }
@@ -23,7 +23,7 @@ public class StackUsingArray<T>
 
     public T Pop()
     {
-        if (_top == -1) 
+        if (_top == -1)
         {
             throw new InvalidOperationException("Stack is empty.");
         }
